@@ -2,11 +2,11 @@
   "assets": {
     "index.json.gz": {
       "bytes": 11451,
-      "sha256": "266fcea3591e16f72e2853de35c73059463e32b65f2c541104bc4c30d753c39f"
+      "sha256": "0a1cbb823bd172cb055e2e26bc5aa20a75b015ef1a468dd89b1c53024025de74"
     },
     "stops-ttc.json.gz": {
-      "bytes": 239365,
-      "sha256": "ba40abb242151ab029705b33b9557f5d938dd3dab57fecd67b11d84c2037f094"
+      "bytes": 239367,
+      "sha256": "866308debd7f92db60782a6095ce6d7395afd7769d25d9fd3b5708781f71c606"
     }
   },
   "counts": {
@@ -15,8 +15,8 @@
     "ttc_stop_refs": 16247,
     "ttc_stops": 9075
   },
-  "generated_at": "2026-11-30T19:25:45+00:00",
-  "revision": "a098a00b0a188511",
+  "generated_at": "2026-12-07T19:50:13+00:00",
+  "revision": "531847306eda7004",
   "schema_version": 1,
   "source_url": "https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/SurfaceGTFS.zip"
 }
